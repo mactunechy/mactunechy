@@ -8,11 +8,12 @@
 
 ## 🚀 About Me
 
-I'm a **Fullstack Engineer** based in **Cape Town, South Africa** 🇿🇦, passionate about building scalable web applications and cloud solutions. Currently working at **Innstyle**, I love bridging the gap between frontend elegance and backend robustness.
+I'm a **Fullstack Engineer** and **AWS Solutions Architect** based in **Cape Town, South Africa** 🇿🇦, passionate about building scalable web applications and cloud solutions. Currently working at **Innstyle**, I love bridging the gap between frontend elegance and backend robustness.
 
 - 🌐 **Website**: [bridging-bytes.com](https://bridging-bytes.com)
 - 💼 **Company**: Innstyle
 - 📍 **Location**: Cape Town, South Africa
+- ☁️ **Certified**: [AWS Solutions Architect](https://cp.certmetrics.com/amazon/en/public/verify/credential/1ce13f1987074e6fa71f63605a84fb1d)
 - 🎯 **Focus**: Fullstack Development, Cloud Architecture (AWS), Payment Solutions
 - 💡 **Currently**: Building innovative PayFast integrations and exploring new tech
 - 📧 **Let's connect**: Always open to interesting conversations and collaborations!
@@ -43,6 +44,7 @@ I'm a **Fullstack Engineer** based in **Cape Town, South Africa** 🇿🇦, pass
 ### Database & Cloud
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS Solutions Architect](https://img.shields.io/badge/AWS-Solutions%20Architect%20Certified-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ### Tools & Others
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -153,6 +155,7 @@ const dellan = {
     location: "Cape Town, South Africa 🇿🇦",
     company: "Innstyle",
     website: "bridging-bytes.com",
+    certifications: ["AWS Solutions Architect"],
     
     code: {
         frontend: ["React.js", "HTML5", "CSS3", "TailwindCSS"],
@@ -163,7 +166,7 @@ const dellan = {
         tools: ["Git", "VS Code", "Neovim", "Docker"]
     },
     
-    currentlyLearning: ["AWS Solutions Architecture", "Advanced TypeScript Patterns"],
+    currentlyLearning: ["Advanced AWS Services", "Advanced TypeScript Patterns"],
     interests: ["Payment Systems", "Cloud Architecture", "Developer Tools", "Open Source"],
     
     funFact: "I love building tools that make other developers' lives easier! 🚀"
