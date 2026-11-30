@@ -1,4 +1,4 @@
-# Hi there, I'm Dellan Muchengapadare! 👋
+# Hi there, I'm Dellan! 👋
 
 <div align="center">
   
