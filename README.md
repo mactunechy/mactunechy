@@ -8,12 +8,12 @@
 
 ## 🚀 About Me
 
-I'm a **Fullstack Engineer** and **AWS Solutions Architect** based in **Cape Town, South Africa** 🇿🇦, passionate about building scalable web applications and cloud solutions. Currently working at **Innstyle**, I love bridging the gap between frontend elegance and backend robustness.
+I'm a **Fullstack Engineer** and **AWS Solutions Architect** based in **Cape Town, South Africa** 🇿🇦, passionate about building scalable web applications and cloud solutions. Currently working at [Innstyle](https://innstyle.co.za), where I develop payment solutions and other innovative applications.
 
 - 🌐 **Website**: [bridging-bytes.com](https://bridging-bytes.com)
 - 💼 **Company**: Innstyle
 - 📍 **Location**: Cape Town, South Africa
-- ☁️ **Certified**: [AWS Solutions Architect](https://cp.certmetrics.com/amazon/en/public/verify/credential/1ce13f1987074e6fa71f63605a84fb1d)
+- ☁️ **Certified**: [AWS Solutions Architect](https://cp.certmetrics.com/amazon/en/public/verify/credential/1ce13f1987074e6fa7dbe1d336fcae5b)
 - 🎯 **Focus**: Fullstack Development, Cloud Architecture (AWS), Payment Solutions
 - 💡 **Currently**: Building innovative PayFast integrations and exploring new tech
 - 📧 **Let's connect**: Always open to interesting conversations and collaborations!
@@ -79,22 +79,19 @@ I'm a **Fullstack Engineer** and **AWS Solutions Architect** based in **Cape Tow
       </div>
     </td>
     <td width="50%">
-      <h3 align="center">📝 Medium Clone</h3>
+      <h3 align="center">✨ Dslopify</h3>
       <div align="center">
-        <a href="https://github.com/mactunechy/medium-clone-mern-stack" target="_blank">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=mactunechy&repo=medium-clone-mern-stack&theme=tokyonight&hide_border=true" />
+        <a href="https://github.com/mactunechy/dslopify" target="_blank">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=mactunechy&repo=dslopify&theme=tokyonight&hide_border=true" />
         </a>
         <br>
         <br>
         <p>
-          <a href="https://github.com/mactunechy/medium-clone-mern-stack" target="_blank">
-            <img src="https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&color=F7DF1E"/>
-          </a>
-          <a href="https://github.com/mactunechy/medium-clone-mern-stack" target="_blank">
-            <img src="https://img.shields.io/badge/Stars-22-yellow?style=flat&logo=github"/>
+          <a href="https://github.com/mactunechy/dslopify" target="_blank">
+            <img src="https://img.shields.io/badge/Stars-1-yellow?style=flat&logo=github"/>
           </a>
         </p>
-        <p><strong>MERN Stack</strong> - Fullstack blogging application with MongoDB, Express, React, and Node.js</p>
+        <p><strong>AI Developer Tools</strong> - AI skills to detect and remove UI slop</p>
       </div>
     </td>
   </tr>
